@@ -1,6 +1,5 @@
 if game.GameId == 73885730 then -- PrisonLife
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/PrisonLife.txt"))()
-    print("Prison")
 elseif game.GameId == 504035427 then -- Zombie Attack
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Zombie%20Attack.lua"))()
 elseif game.GameId == 3967853925 then -- 1 Jump Every Seconds
