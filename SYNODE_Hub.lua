@@ -5,6 +5,8 @@ elseif game.GameId == 504035427 then -- Zombie Attack
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Zombie%20Attack.lua"))()
 elseif game.GameId == 3967853925 then -- 1 Jump Every Seconds
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/1%20Jump%20Every%20Seconds.lua"))()
+elseif game.GameId == 111958650 then -- Arsenal
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Arsenal.lua")()
 else
     game.Players.LocalPlayer:kick("Game is not in SYNODE Hub! Join Discord.gg/XHtHQBuKmk for more informations")
 end
