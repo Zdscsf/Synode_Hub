@@ -6,8 +6,10 @@ elseif game.GameId == 3967853925 then -- 1 Jump Every Seconds
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/1%20Jump%20Every%20Seconds.lua"))()
 elseif game.GameId == 111958650 then -- Arsenal
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Arsenal.lua"))()
-    elseif game.GameId == 1202096104 then -- Driving Empire
+elseif game.GameId == 1202096104 then -- Driving Empire
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Driving%20Empire.lua"))()
+elseif game.GameId == 10774657974 then -- Name Them All
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Name%20Them%20All.lua"))()
 else
     game.Players.LocalPlayer:kick("Game is not in SYNODE Hub! Join Discord.gg/XHtHQBuKmk for more informations")
 end
