@@ -10,6 +10,8 @@ elseif game.GameId == 1202096104 then -- Driving Empire
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Driving%20Empire.lua"))()
 elseif game.GameId == 10774657974 then -- Name Them All
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Name%20Them%20All.lua"))()
+elseif game.GameId == 10774418142 then -- Firecracker Sim
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Firecracker%20Sim.lua"))()
 else
     game.Players.LocalPlayer:kick("Game is not in SYNODE Hub! Join Discord.gg/XHtHQBuKmk for more informations")
 end
