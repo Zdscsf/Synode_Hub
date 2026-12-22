@@ -17,3 +17,6 @@ elseif game.GameId == 3476371299 then -- Race Clicker
 else
     game.Players.LocalPlayer:kick("Game is not in SYNODE Hub! Join Discord.gg/XHtHQBuKmk for more informations")
 end
+
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Misc/Anti_AFK.lua"))()
