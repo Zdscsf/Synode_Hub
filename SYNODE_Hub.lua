@@ -1,19 +1,19 @@
 if game.GameId == 73885730 then -- PrisonLife
     loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/PrisonLife.lua"))()
 elseif game.GameId == 504035427 then -- Zombie Attack
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Zombie%20Attack.lua"))()
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/ZombieAttack.lua"))()
 elseif game.GameId == 3967853925 then -- 1 Jump Every Seconds
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/1%20Jump%20Every%20Seconds.lua"))()
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/1JumpEverySeconds.lua"))()
 elseif game.GameId == 111958650 then -- Arsenal
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Arsenal.lua"))()
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/Arsenal.lua"))()
 elseif game.GameId == 1202096104 then -- Driving Empire
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Driving%20Empire.lua"))()
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/DrivingEmpire.lua"))()
 elseif game.GameId == 10774657974 then -- Name Them All
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Name%20Them%20All.lua"))()
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/NameThemAll.lua"))()
 elseif game.GameId == 10774418142 then -- Firecracker Sim
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Firecracker%20Sim.lua"))()
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/FirecrackerSim.lua"))()
 elseif game.GameId == 3476371299 then -- Race Clicker
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/Games/Race%20Clicker.lua"))()
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/RaceClicker.lua"))()
 else
     game.Players.LocalPlayer:kick("Game is not in SYNODE Hub! Join Discord.gg/XHtHQBuKmk for more informations")
 end
