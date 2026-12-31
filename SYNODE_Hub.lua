@@ -14,6 +14,10 @@ elseif game.GameId == 10774418142 then -- Firecracker Sim
     loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/FirecrackerSim.lua"))()
 elseif game.GameId == 3476371299 then -- Race Clicker
     loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/RaceClicker.lua"))()
+elseif game.GameId == 372226183 then -- Flee The Facility
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/FleeTheFacility.lua"))()
+elseif game.GameId == 6026405541 then -- 10Player Flee The Facility
+    loadstring(game:HttpGet("https://synodehub.synode-studio.workers.dev/10PlayerFleeTheFacility.lua"))()
 else
     game.Players.LocalPlayer:kick("Game is not in SYNODE Hub! Join Discord.gg/XHtHQBuKmk for more informations")
 end
